@@ -23,32 +23,32 @@ return [
     ],
     'features'   => [
         [
-            'en' => ['title' => 'Status-change emails', 'desc' => 'Notify the customer when a return is approved, rejected or completed (shipped).'],
-            'pl' => ['title' => 'E-maile o statusie', 'desc' => 'Powiadom klienta, gdy zgłoszenie zostanie zatwierdzone, odrzucone lub zakończone (wdrożone).'],
+            'en' => ['title' => 'Status-change emails', 'desc' => 'Notify the customer when a return is approved, rejected or completed.'],
+            'pl' => ['title' => 'E-maile o statusie', 'desc' => 'Powiadom klienta, gdy zgłoszenie zostanie zatwierdzone, odrzucone lub zakończone.'],
         ],
         [
-            'en' => ['title' => 'Refund amount line', 'desc' => 'Include the refund amount in the completed-status email (shipped).'],
-            'pl' => ['title' => 'Kwota zwrotu w e-mailu', 'desc' => 'Dołącz kwotę zwrotu w wiadomości o statusie Completed (wdrożone).'],
+            'en' => ['title' => 'Refund amount line', 'desc' => 'Include the refund amount in the completed-status email.'],
+            'pl' => ['title' => 'Kwota zwrotu w e-mailu', 'desc' => 'Dołącz kwotę zwrotu do wiadomości o statusie "Completed".'],
         ],
         [
-            'en' => ['title' => 'Store credit line', 'desc' => 'Include store-credit code and amount in the completed email (shipped).'],
-            'pl' => ['title' => 'Kredyt sklepowy w e-mailu', 'desc' => 'Dołącz kod i kwotę kredytu sklepowego w wiadomości o zakończeniu (wdrożone).'],
+            'en' => ['title' => 'Store credit line', 'desc' => 'Include store-credit code and amount in the completed email.'],
+            'pl' => ['title' => 'Kredyt sklepowy w e-mailu', 'desc' => 'Dołącz kod i kwotę kredytu sklepowego do wiadomości o zakończeniu zwrotu.'],
         ],
         [
             'en' => ['title' => 'Return shipping labels', 'desc' => 'Enter the label URL, carrier and tracking number on the request; the status email passes them to the customer. The plugin does not create labels with a carrier.'],
             'pl' => ['title' => 'Etykiety zwrotnej wysyłki', 'desc' => 'W zgłoszeniu wpisujesz link do etykiety, przewoźnika i numer przesyłki, a e-mail o statusie przekazuje je klientowi. Wtyczka nie tworzy etykiet u przewoźnika.'],
         ],
         [
-            'en' => ['title' => 'Automatic store credit', 'desc' => 'Issue store credit automatically when a return is completed (shipped).'],
-            'pl' => ['title' => 'Automatyczny kredyt sklepowy', 'desc' => 'Wystaw kredyt sklepowy automatycznie po zakończeniu zwrotu (wdrożone).'],
+            'en' => ['title' => 'Automatic store credit', 'desc' => 'Issue store credit automatically when a return is completed.'],
+            'pl' => ['title' => 'Automatyczny kredyt sklepowy', 'desc' => 'Wystaw kredyt sklepowy automatycznie po zakończeniu zwrotu.'],
         ],
         [
-            'en' => ['title' => 'Return-reason analytics', 'desc' => 'A dashboard of return reasons, rates and trends to spot the products and causes driving returns (shipped).'],
-            'pl' => ['title' => 'Analityka powodów', 'desc' => 'Pulpit powodów, trendów i linii produktowych napędzających zwroty (wdrożone).'],
+            'en' => ['title' => 'Return-reason analytics', 'desc' => 'A dashboard of return reasons, rates and trends to spot the products and causes driving returns.'],
+            'pl' => ['title' => 'Analityka powodów zwrotów', 'desc' => 'Zestawienie powodów zwrotów, ich udziału i trendów, które pokazuje, jakie produkty i przyczyny stoją za zwrotami.'],
         ],
         [
-            'en' => ['title' => 'Refund actions', 'desc' => 'Process WooCommerce refunds from the return request screen (RefundActions, shipped in 0.6.0). Since 1.1.0 a request opened from a Withdraw declaration shows its refund deadline, and the shop gets one email reminder before it. For cash-on-delivery and bank-transfer orders the customer can enter a refund bank account (IBAN) on the form, stored encrypted and masked in admin.'],
-            'pl' => ['title' => 'Akcje zwrotu środków', 'desc' => 'Przetwarzaj zwroty WooCommerce z ekranu zgłoszenia zwrotu (RefundActions, wdrożone w 0.6.0). Od 1.1.0 zgłoszenie otwarte z odstąpienia w Withdraw pokazuje termin zwrotu pieniędzy, a sklep dostaje jedno przypomnienie e-mailem przed jego upływem. Przy płatności za pobraniem albo przelewem klient może podać w formularzu numer rachunku (IBAN), zapisywany w postaci zaszyfrowanej i maskowany w panelu.'],
+            'en' => ['title' => 'Refund actions', 'desc' => 'Process WooCommerce refunds from the return request screen. A request opened from a Withdraw declaration shows its refund deadline, and the shop can get one email reminder before it. For cash-on-delivery and bank-transfer orders the customer can enter a refund bank account (IBAN) on the form, stored encrypted and masked in admin.'],
+            'pl' => ['title' => 'Akcje zwrotu środków', 'desc' => 'Przetwarzaj zwroty WooCommerce z ekranu zgłoszenia zwrotu. Zgłoszenie otwarte z odstąpienia w Withdraw pokazuje termin zwrotu pieniędzy, a sklep może dostać jedno przypomnienie e-mailem przed jego upływem. Przy płatności za pobraniem albo przelewem klient może podać w formularzu numer rachunku (IBAN), zapisywany w postaci zaszyfrowanej i maskowany w panelu.'],
         ],
     ],
 ];
