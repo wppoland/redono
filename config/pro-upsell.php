@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Status emails, return shipping labels, automatic store credit, return-reason analytics and refund actions ship in version 0.6.0. Feature-complete PRO.',
-        'pl' => 'Wydanie 0.6.0 dostarcza e-maile statusu, etykiety zwrotne, automatyczny kredyt sklepowy, analitykę powodów i akcje zwrotu środków. Feature-complete PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Status-change emails', 'desc' => 'Notify the customer when a return is approved, rejected or completed.'],
