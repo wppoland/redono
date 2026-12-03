@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Returns - RMA and Return Requests for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redono\n"
-"POT-Creation-Date: 2026-11-25T14:32:01+00:00\n"
+"POT-Creation-Date: 2026-12-03T07:38:49+00:00\n"
 "PO-Revision-Date: 2026-06-15 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -18,29 +18,29 @@ msgstr ""
 "X-Generator: WP-CLI 2.12.0\n"
 
 #. Plugin Name of the plugin
-#: redono.php
+#: redono.php:3
 msgid "Redono - Returns and RMA for WooCommerce"
 msgstr "Redono - zwroty i RMA dla WooCommerce"
 
 #. Plugin URI of the plugin
-#: redono.php
+#: redono.php:4
 msgid "https://plogins.com/redono/"
 msgstr ""
 
 #. Description of the plugin
-#: redono.php
+#: redono.php:5
 msgid ""
 "Let customers request returns, complaints and repairs from their account and "
 "manage RMAs in the admin."
 msgstr ""
 
 #. Author of the plugin
-#: redono.php
+#: redono.php:10
 msgid "WPPoland.com"
 msgstr "WPPoland.com"
 
 #. Author URI of the plugin
-#: redono.php
+#: redono.php:11
 msgid "https://wppoland.com"
 msgstr "https://wppoland.com"
 
@@ -237,13 +237,13 @@ msgid "Ecosystem integrations"
 msgstr ""
 
 #: src/Admin/Settings.php:233
-msgid "Plogins Withdraw"
+msgid "Withdraw"
 msgstr ""
 
 #: src/Admin/Settings.php:237
 msgid ""
-"Plogins Withdraw is active. It handles right-of-withdrawal requests with its "
-"own form and list, separate from the return requests here."
+"The Withdraw plugin is active. It handles right-of-withdrawal requests with "
+"its own form and list, separate from the return requests here."
 msgstr ""
 
 #. translators: %s: partner plugin name, linked to its search on the Add Plugins screen.
