@@ -1,6 +1,6 @@
 === Redono - Returns and RMA for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, returns, rma, complaint, repair
+Tags: returns, woocommerce returns, rma, repair, exchange
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
