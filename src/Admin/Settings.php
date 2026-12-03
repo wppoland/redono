@@ -230,11 +230,11 @@ final class Settings implements HasHooks
                     <table class="form-table" role="presentation">
                         <tbody>
                             <tr>
-                                <th scope="row"><?php esc_html_e('Plogins Withdraw', 'redono'); ?></th>
+                                <th scope="row"><?php esc_html_e('Withdraw', 'redono'); ?></th>
                                 <td>
                                     <?php if (class_exists('\Withdraw\Plugin')) : ?>
                                         <p class="description" style="color:#007017;font-weight:600;">
-                                            <?php esc_html_e('Plogins Withdraw is active. It handles right-of-withdrawal requests with its own form and list, separate from the return requests here.', 'redono'); ?>
+                                            <?php esc_html_e('The Withdraw plugin is active. It handles right-of-withdrawal requests with its own form and list, separate from the return requests here.', 'redono'); ?>
                                         </p>
                                     <?php else : ?>
                                         <p class="description">
@@ -242,7 +242,7 @@ final class Settings implements HasHooks
                                             printf(
                                                 /* translators: %s: partner plugin name, linked to its search on the Add Plugins screen. */
                                                 esc_html__('Install %s to add a right-of-withdrawal button and form next to your returns flow.', 'redono'),
-                                                '<a href="' . esc_url(admin_url('plugin-install.php?s=' . rawurlencode('Plogins Withdraw - Right of Withdrawal Button for WooCommerce') . '&tab=search&type=term')) . '">' . esc_html('Plogins Withdraw - Right of Withdrawal Button for WooCommerce') . '</a>'
+                                                '<a href="' . esc_url(admin_url('plugin-install.php?s=' . rawurlencode('Withdraw - Right of Withdrawal Button for WooCommerce') . '&tab=search&type=term')) . '">' . esc_html('Withdraw - Right of Withdrawal Button for WooCommerce') . '</a>'
                                             );
                                             ?>
                                         </p>
