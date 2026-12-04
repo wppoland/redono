@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.17
+Stable tag: 1.3.18
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -174,11 +174,14 @@ Redono is fully translatable and ships the `redono.pot` template. Translations a
 
 == Privacy ==
 
-Redono stores each return request (order ID, customer ID, items, reason, note, status) as a returns_rma post in your WordPress database, emails the request to the site admin and a receipt to the order's billing address through your site's own mail setup, registers a privacy data exporter and eraser, and sends no data to external services.
+Redono stores each return request (order ID, customer ID, items, reason, note, status) as a returns_rma post in your WordPress database, emails the request to the site admin and a receipt to the order's billing address through your site's own mail setup, registers a privacy data exporter and eraser, and sends no data to external services. Deleting the plugin removes its options and all return requests, except a return opened from a right-of-withdrawal declaration (Redono Pro), which stays as the record of that withdrawal.
 
 Full details: [plogins.com/redono/privacy/](https://plogins.com/redono/privacy/)
 
 == Changelog ==
+
+= 1.3.18 =
+* Fixed: deleting the plugin now also deletes return requests (customer notes, order and customer IDs). A return opened from a withdrawal declaration (Redono Pro) stays, as the record of that withdrawal.
 
 = 1.3.17 =
 * Settings: the Ecosystem integrations card uses the current name of the Withdraw plugin, and its install link searches for that name.

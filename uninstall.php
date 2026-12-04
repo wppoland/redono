@@ -2,10 +2,12 @@
 /**
  * Uninstall cleanup for Returns.
  *
- * Runs when the plugin is deleted from wp-admin. Removes the plugin's options.
- * Submitted return requests (the returns_rma custom post type) are intentionally
- * left in place: they are merchant records that should survive a reinstall and
- * can be removed manually from the Return Requests list.
+ * Runs when the plugin is deleted from wp-admin. Removes the plugin's options
+ * and the submitted return requests (the returns_rma custom post type, which
+ * holds customer names, emails, notes and order IDs). A return opened from a
+ * right-of-withdrawal declaration (Redono Pro links it with the meta key
+ * _returns_pro_withdrawal_id) is the statutory record of that withdrawal and
+ * stays.
  *
  * @package Returns
  */
@@ -21,6 +23,22 @@ function returns_uninstall_site(): void
 {
     delete_option('returns_settings');
     delete_option('returns_db_version');
+
+    do {
+        $ids = get_posts([
+            'post_type'      => 'returns_rma',
+            'post_status'    => ['any', 'trash'], // 'any' skips the trash
+            'fields'         => 'ids',
+            'posts_per_page' => 100,
+            'no_found_rows'  => true,
+            'meta_query'     => [['key' => '_returns_pro_withdrawal_id', 'compare' => 'NOT EXISTS']],
+        ]);
+        $gone = 0;
+        foreach ($ids as $id) {
+            $gone += wp_delete_post((int) $id, true) ? 1 : 0;
+        }
+        // Stop when nothing was deleted: another plugin may veto the deletion.
+    } while ($gone > 0);
 }
 
 // Options are per site, so a network uninstall has to visit every site.
