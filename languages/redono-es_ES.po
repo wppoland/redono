@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Returns - RMA and Return Requests for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redono\n"
-"POT-Creation-Date: 2026-12-03T07:38:49+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:49:01+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:38+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -793,6 +793,12 @@ msgstr "Sustitución"
 #: src/Support/Types.php:108
 msgid "Refund"
 msgstr "Reembolso"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:400
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid ""
 #~ "Let customers request returns, complaints and repairs (Right to Repair) "
