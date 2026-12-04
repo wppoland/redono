@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-03T07:38:49+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:49:01+00:00\n"
 "Project-Id-Version: Redono - Returns and RMA for WooCommerce 1.3.17\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redono\n"
 "X-Domain: redono\n"
@@ -742,4 +742,10 @@ msgstr ""
 
 #: src/Support/Types.php:108
 msgid "Refund"
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:400
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""

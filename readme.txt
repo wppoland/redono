@@ -172,6 +172,12 @@ Redono connects to no external services. It sends no data off your site and load
 
 Redono is fully translatable and ships the `redono.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Redono stores each return request (order ID, customer ID, items, reason, note, status) as a returns_rma post in your WordPress database, emails the request to the site admin and a receipt to the order's billing address through your site's own mail setup, registers a privacy data exporter and eraser, and sends no data to external services.
+
+Full details: [plogins.com/redono/privacy/](https://plogins.com/redono/privacy/)
+
 == Changelog ==
 
 = 1.3.17 =
