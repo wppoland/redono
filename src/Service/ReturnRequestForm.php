@@ -40,6 +40,9 @@ final class ReturnRequestForm implements HasHooks
     /** @var array<string, string> Submitted values retained for the error re-render. */
     private array $submitted = [];
 
+    /** @var list<string> Names of the selected items the shop excludes from returns. */
+    private array $excludedNames = [];
+
     public function __construct(
         private readonly ReturnRequest $requests,
         private readonly GuestAccess $guest,
@@ -278,7 +281,7 @@ final class ReturnRequestForm implements HasHooks
         }
 
         $orderId = (int) $order->get_id();
-        $items  = $this->collectItems($order);
+        $items  = $this->collectItems($order, $type);
         $reason = isset($_POST['returns_reason']) ? sanitize_text_field(wp_unslash($_POST['returns_reason'])) : '';
         $note   = isset($_POST['returns_note']) ? sanitize_textarea_field(wp_unslash($_POST['returns_note'])) : '';
         $remedy = isset($_POST['returns_remedy']) ? sanitize_key(wp_unslash($_POST['returns_remedy'])) : '';
@@ -297,7 +300,16 @@ final class ReturnRequestForm implements HasHooks
             $this->errors['type'] = __('The time limit for this kind of request has passed for this order.', 'redono');
         }
 
-        if ([] === $items) {
+        if ([] !== $this->excludedNames) {
+            // A mixed selection would otherwise be submitted without the
+            // excluded lines and the customer would never learn they were left
+            // out, so the whole request stops here and the lines are named.
+            $this->errors['items'] = sprintf(
+                /* translators: %s: comma-separated product names */
+                __('These items cannot be returned: %s. If a product is faulty, choose Complaint or Repair instead.', 'redono'),
+                implode(', ', $this->excludedNames),
+            );
+        } elseif ([] === $items) {
             $this->errors['items'] = __('Please select at least one item.', 'redono');
         }
 
@@ -524,7 +536,7 @@ final class ReturnRequestForm implements HasHooks
      *
      * @return array<int, array{item_id: int, name: string, qty: int}>
      */
-    private function collectItems(\WC_Order $order): array
+    private function collectItems(\WC_Order $order, string $type): array
     {
         // phpcs:disable WordPress.Security.NonceVerification.Missing -- nonce is verified in maybeHandleSubmit() before this runs.
         $selected = isset($_POST['returns_items']) && is_array($_POST['returns_items'])
@@ -546,6 +558,26 @@ final class ReturnRequestForm implements HasHooks
             }
 
             if (! $item instanceof \WC_Order_Item_Product) {
+                continue;
+            }
+
+            /**
+             * Whether an ordered item may be part of this request.
+             *
+             * Runs on the server side only, once the type is known, so a
+             * product the shop never takes back can still be complained about
+             * or repaired: the filter sees the type and answers for it. A
+             * posted item id cannot get around the answer. Redono Pro uses it
+             * for the product and category exclusions on returns; a shop
+             * without that plugin keeps every item.
+             *
+             * @param bool                   $allowed Whether the item may be in this request.
+             * @param \WC_Order_Item_Product $item    The order line.
+             * @param \WC_Order             $order   The order the line belongs to.
+             * @param string                 $type    The chosen request type, e.g. "return", "complaint" or "repair".
+             */
+            if (! apply_filters('returns/item_returnable', true, $item, $order, $type)) {
+                $this->excludedNames[] = $item->get_name();
                 continue;
             }
 
@@ -640,6 +672,11 @@ final class ReturnRequestForm implements HasHooks
                             if (! $item instanceof \WC_Order_Item_Product) {
                                 continue;
                             }
+
+                            // Every line is listed, whatever the type: a product
+                            // the shop excludes from returns can still be
+                            // complained about. collectItems() applies the rule
+                            // once the customer has chosen the type.
                             $itemId = (int) $itemId;
                             $maxQty = max(1, (int) $item->get_quantity());
                             ?>
