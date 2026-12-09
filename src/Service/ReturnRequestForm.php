@@ -549,6 +549,22 @@ final class ReturnRequestForm implements HasHooks
                 continue;
             }
 
+            /**
+             * Whether an ordered item may be returned at all.
+             *
+             * Filters the item out of the form and out of the server-side
+             * collection alike, so an excluded product cannot be requested by
+             * posting its id. Redono Pro uses it for the product and category
+             * exclusions; a shop without that plugin keeps every item.
+             *
+             * @param bool                 $returnable Whether the item can be returned.
+             * @param \WC_Order_Item_Product $item       The order line.
+             * @param \WC_Order            $order        The order the line belongs to.
+             */
+            if (! apply_filters('returns/item_returnable', true, $item, $order)) {
+                continue;
+            }
+
             $maxQty   = max(1, (int) $item->get_quantity());
             $wantQty  = isset($rawQty[$itemId]) ? absint($rawQty[$itemId]) : $maxQty;
             $wantQty  = min(max(1, $wantQty), $maxQty);
@@ -640,6 +656,12 @@ final class ReturnRequestForm implements HasHooks
                             if (! $item instanceof \WC_Order_Item_Product) {
                                 continue;
                             }
+
+                            /** This filter is documented in collectItems(). */
+                            if (! apply_filters('returns/item_returnable', true, $item, $order)) {
+                                continue;
+                            }
+
                             $itemId = (int) $itemId;
                             $maxQty = max(1, (int) $item->get_quantity());
                             ?>

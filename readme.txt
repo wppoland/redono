@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.18
+Stable tag: 1.3.19
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -179,6 +179,9 @@ Redono stores each return request (order ID, customer ID, items, reason, note, s
 Full details: [plogins.com/redono/privacy/](https://plogins.com/redono/privacy/)
 
 == Changelog ==
+
+= 1.3.19 =
+* New: the `returns/item_returnable` filter lets an add-on keep a product out of the return form and out of the request server-side, so a posted item id cannot get around it. Redono Pro uses it for product and category exclusions.
 
 = 1.3.18 =
 * Fixed: deleting the plugin now also deletes return requests (customer notes, order and customer IDs). A return opened from a withdrawal declaration (Redono Pro) stays, as the record of that withdrawal.
