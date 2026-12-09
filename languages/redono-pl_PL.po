@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Returns - RMA and Return Requests for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redono\n"
-"POT-Creation-Date: 2026-12-04T13:49:01+00:00\n"
+"POT-Creation-Date: 2026-12-09T20:15:08+00:00\n"
 "PO-Revision-Date: 2026-06-15 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -98,28 +98,28 @@ msgstr "jedna licencja, wszystkie funkcje PRO"
 msgid "What %s adds"
 msgstr "Co dodaje %s"
 
-#: src/Admin/Settings.php:67
+#: src/Admin/Settings.php:68
 msgid "Redono: returns and RMA"
 msgstr ""
 
-#: src/Admin/Settings.php:68
+#: src/Admin/Settings.php:69
 msgid "Redono"
 msgstr ""
 
-#: src/Admin/Settings.php:85
+#: src/Admin/Settings.php:86
 msgid "Settings"
 msgstr ""
 
-#: src/Admin/Settings.php:86 src/PostType/ReturnRequest.php:71
+#: src/Admin/Settings.php:87 src/PostType/ReturnRequest.php:71
 #: src/PostType/ReturnRequest.php:73 src/PostType/ReturnRequest.php:74
 msgid "Return Requests"
 msgstr "Zgłoszenia zwrotów"
 
-#: src/Admin/Settings.php:127
+#: src/Admin/Settings.php:128
 msgid "Let customers request returns from their account"
 msgstr "Pozwól klientom zgłaszać zwroty z poziomu konta"
 
-#: src/Admin/Settings.php:129
+#: src/Admin/Settings.php:130
 msgid ""
 "Customers open a return from My Account > Orders: they pick items, a "
 "quantity, a reason and an optional note. Each request is emailed to you and "
@@ -131,27 +131,27 @@ msgstr ""
 "wysyłane do Ciebie e-mailem i zapisywane jako prywatny wpis, którym "
 "zarządzasz tutaj, wraz ze statusem, który klient może śledzić."
 
-#: src/Admin/Settings.php:132
+#: src/Admin/Settings.php:133
 msgid "View return requests"
 msgstr "Zobacz zgłoszenia zwrotów"
 
-#: src/Admin/Settings.php:141
+#: src/Admin/Settings.php:142
 msgid "Availability"
 msgstr "Dostępność"
 
-#: src/Admin/Settings.php:142
+#: src/Admin/Settings.php:143
 msgid "The master switch for the whole return flow."
 msgstr "Wyłącznik główny całego przepływu powrotnego."
 
-#: src/Admin/Settings.php:146
+#: src/Admin/Settings.php:147
 msgid "Enable returns"
 msgstr "Włącz zwroty"
 
-#: src/Admin/Settings.php:152
+#: src/Admin/Settings.php:153
 msgid "Let customers request a return from My Account."
 msgstr "Pozwól klientom poprosić o zwrot z poziomu Mojego konta."
 
-#: src/Admin/Settings.php:154
+#: src/Admin/Settings.php:155
 msgid ""
 "On: a \"Request a return\" link appears next to eligible orders, and the "
 "request form is reachable. Off: the link and form disappear from the "
@@ -162,11 +162,11 @@ msgstr ""
 "znikają ze sklepu, istniejące zapytania pozostają w Twoich rejestrach. "
 "Domyślnie włączone."
 
-#: src/Admin/Settings.php:162
+#: src/Admin/Settings.php:163
 msgid "What can be returned"
 msgstr "Co można zwrócić"
 
-#: src/Admin/Settings.php:163
+#: src/Admin/Settings.php:164
 msgid ""
 "Decide which orders qualify and for how long. An order must clear both tests "
 "before its \"Request a return\" link shows."
@@ -174,11 +174,11 @@ msgstr ""
 "Zdecyduj, które zamówienia się kwalifikują i na jak długo. Zamówienie musi "
 "przejść oba testy, zanim pojawi się link „Poproś o zwrot”."
 
-#: src/Admin/Settings.php:167 src/Admin/Settings.php:170
+#: src/Admin/Settings.php:168 src/Admin/Settings.php:171
 msgid "Eligible order statuses"
 msgstr "Statusy zamówień objęte zwrotem"
 
-#: src/Admin/Settings.php:181
+#: src/Admin/Settings.php:182
 msgid ""
 "Orders in any other status never show the return link. Most shops pick the "
 "statuses that mean \"the customer has the goods\", usually Completed (and "
@@ -193,11 +193,11 @@ msgstr ""
 "odznaczysz, opcja Zakończone pozostanie zachowana, więc funkcja nadal będzie "
 "działać."
 
-#: src/Admin/Settings.php:186
+#: src/Admin/Settings.php:187
 msgid "Return window (days)"
 msgstr "Okno zwrotu (dni)"
 
-#: src/Admin/Settings.php:192
+#: src/Admin/Settings.php:193
 msgid ""
 "Applies to Return requests. Counted from the order date. After it passes, "
 "the customer can no longer choose Return for that order. Set 0 to accept "
@@ -205,16 +205,16 @@ msgid ""
 msgstr ""
 
 #. translators: %s is the date the return window closes.
-#: src/Admin/Settings.php:197
+#: src/Admin/Settings.php:198
 #, php-format
 msgid "Example: an order placed today can be returned until %s."
 msgstr "Przykład: zamówienie złożone dzisiaj można zwrócić do %s."
 
-#: src/Admin/Settings.php:206
+#: src/Admin/Settings.php:207
 msgid "Complaint and repair window (months)"
 msgstr ""
 
-#: src/Admin/Settings.php:212
+#: src/Admin/Settings.php:213
 msgid ""
 "Applies to Complaint and Repair requests, counted from the order date. A "
 "fault can surface long after the return window has closed, and in the EU the "
@@ -225,40 +225,40 @@ msgid ""
 msgstr ""
 
 #. translators: %s is the date the complaint and repair window closes.
-#: src/Admin/Settings.php:217
+#: src/Admin/Settings.php:218
 #, php-format
 msgid ""
 "Example: an order placed today can receive a complaint or repair request "
 "until %s."
 msgstr ""
 
-#: src/Admin/Settings.php:229
+#: src/Admin/Settings.php:230
 msgid "Ecosystem integrations"
 msgstr ""
 
-#: src/Admin/Settings.php:233
+#: src/Admin/Settings.php:234
 msgid "Withdraw"
 msgstr ""
 
-#: src/Admin/Settings.php:237
+#: src/Admin/Settings.php:238
 msgid ""
 "The Withdraw plugin is active. It handles right-of-withdrawal requests with "
 "its own form and list, separate from the return requests here."
 msgstr ""
 
 #. translators: %s: partner plugin name, linked to its search on the Add Plugins screen.
-#: src/Admin/Settings.php:244
+#: src/Admin/Settings.php:245
 #, php-format
 msgid ""
 "Install %s to add a right-of-withdrawal button and form next to your returns "
 "flow."
 msgstr ""
 
-#: src/Admin/Settings.php:253
+#: src/Admin/Settings.php:254
 msgid "Shoplex (EU Compliance)"
 msgstr ""
 
-#: src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258
 msgid ""
 "Shoplex is active. Check under WooCommerce > Shoplex which of its modules "
 "(lowest price from the last 30 days, VAT notice, withdrawal information) are "
@@ -266,42 +266,48 @@ msgid ""
 msgstr ""
 
 #. translators: %s: partner plugin name, linked to its search on the Add Plugins screen.
-#: src/Admin/Settings.php:264
+#: src/Admin/Settings.php:265
 #, php-format
 msgid ""
 "Install %s for modules that show the lowest price from the last 30 days, the "
 "VAT notice and withdrawal information across your store."
 msgstr ""
 
-#: src/Admin/Settings.php:273
+#: src/Admin/Settings.php:274
 msgid "Sizavo (Size Guides)"
 msgstr ""
 
-#: src/Admin/Settings.php:277
+#: src/Admin/Settings.php:278
 msgid ""
 "Sizavo is active. Clear size guides help customers choose the right size and "
 "prevent returns before they happen."
 msgstr ""
 
 #. translators: %s: partner plugin name, linked to its search on the Add Plugins screen.
-#: src/Admin/Settings.php:284
+#: src/Admin/Settings.php:285
 #, php-format
 msgid ""
 "Install %s to reduce return rates by displaying interactive size charts and "
 "measurement guides on product pages."
 msgstr ""
 
-#: src/Admin/Settings.php:317
+#: src/Admin/Settings.php:318
 msgid "any time later, no deadline"
 msgstr "w dowolnym momencie, bez terminu"
 
-#: src/Admin/Settings.php:342
+#: src/Admin/Settings.php:343
 msgid "Processing"
 msgstr "W trakcie realizacji"
 
-#: src/Admin/Settings.php:343 src/Support/Statuses.php:32
+#: src/Admin/Settings.php:344 src/Support/Statuses.php:32
 msgid "Completed"
 msgstr "Zakończone"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:400
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #: src/PostType/ReturnRequest.php:72 src/PostType/ReturnRequest.php:75
 #: src/PostType/ReturnRequest.php:76
@@ -351,12 +357,12 @@ msgstr "Produkty"
 msgid "Return details"
 msgstr "Szczegóły zwrotu"
 
-#: src/PostType/ReturnRequest.php:434 src/Service/ReturnRequestForm.php:694
+#: src/PostType/ReturnRequest.php:434 src/Service/ReturnRequestForm.php:731
 msgid "Preferred remedy"
 msgstr "Preferowane rozwiązanie"
 
 #: src/PostType/ReturnRequest.php:439 src/Service/ReturnPrivacyService.php:83
-#: src/Service/ReturnRequestForm.php:673
+#: src/Service/ReturnRequestForm.php:710
 msgid "Reason"
 msgstr "Powód"
 
@@ -372,13 +378,13 @@ msgstr "Zgłoszone produkty"
 msgid "No items recorded."
 msgstr "Nie zapisano żadnych produktów."
 
-#: src/PostType/ReturnRequest.php:456 src/Service/ReturnRequestForm.php:634
-#: src/Service/ReturnRequestForm.php:651
+#: src/PostType/ReturnRequest.php:456 src/Service/ReturnRequestForm.php:666
+#: src/Service/ReturnRequestForm.php:688
 msgid "Product"
 msgstr "Produkt"
 
-#: src/PostType/ReturnRequest.php:457 src/Service/ReturnRequestForm.php:635
-#: src/Service/ReturnRequestForm.php:656
+#: src/PostType/ReturnRequest.php:457 src/Service/ReturnRequestForm.php:667
+#: src/Service/ReturnRequestForm.php:693
 msgid "Quantity"
 msgstr "Ilość"
 
@@ -402,11 +408,11 @@ msgstr "Filtruj według rodzaju"
 msgid "All types"
 msgstr "Wszystkie rodzaje"
 
-#: src/Service/MyReturns.php:47 src/Service/ReturnRequestForm.php:444
+#: src/Service/MyReturns.php:47 src/Service/ReturnRequestForm.php:456
 msgid "Return requested."
 msgstr "Zwrot został zgłoszony."
 
-#: src/Service/MyReturns.php:48 src/Service/ReturnRequestForm.php:445
+#: src/Service/MyReturns.php:48 src/Service/ReturnRequestForm.php:457
 msgid "We have received your return request and will be in touch shortly."
 msgstr ""
 "Otrzymaliśmy Twoje zgłoszenie zwrotu i wkrótce się z Tobą skontaktujemy."
@@ -456,133 +462,141 @@ msgstr ""
 "Osobiste notatki klienta i identyfikatory usunięte ze zgłoszeń RMA; rekordy "
 "zwrotów zachowane na potrzeby ustawowej księgowości."
 
-#: src/Service/ReturnRequestForm.php:152 src/Service/ReturnRequestForm.php:179
-#: src/Service/ReturnRequestForm.php:579
+#: src/Service/ReturnRequestForm.php:155 src/Service/ReturnRequestForm.php:182
+#: src/Service/ReturnRequestForm.php:611
 msgid "Request a return"
 msgstr "Zgłoś zwrot"
 
-#: src/Service/ReturnRequestForm.php:170 src/Service/ReturnRequestForm.php:219
-#: src/Service/ReturnRequestForm.php:453
+#: src/Service/ReturnRequestForm.php:173 src/Service/ReturnRequestForm.php:222
+#: src/Service/ReturnRequestForm.php:465
 msgid "A request of every type has already been submitted for this order."
 msgstr "Dla tego zamówienia wysłano już zgłoszenia wszystkich rodzajów."
 
-#: src/Service/ReturnRequestForm.php:212 src/Service/ReturnRequestForm.php:275
+#: src/Service/ReturnRequestForm.php:215 src/Service/ReturnRequestForm.php:278
 msgid ""
 "That order could not be found, or you do not have permission to return it."
 msgstr "Nie znaleziono tego zamówienia lub nie masz uprawnień do jego zwrotu."
 
-#: src/Service/ReturnRequestForm.php:226
+#: src/Service/ReturnRequestForm.php:229
 msgid "This order is not eligible for a return."
 msgstr "To zamówienie nie kwalifikuje się do zwrotu."
 
-#: src/Service/ReturnRequestForm.php:251 src/Service/ReturnRequestForm.php:381
+#: src/Service/ReturnRequestForm.php:254 src/Service/ReturnRequestForm.php:393
 msgid "Your session expired. Please try again."
 msgstr "Twoja sesja wygasła. Spróbuj ponownie."
 
-#: src/Service/ReturnRequestForm.php:263
+#: src/Service/ReturnRequestForm.php:266
 msgid "Please log in to request a return."
 msgstr "Zaloguj się, aby zgłosić zwrot."
 
-#: src/Service/ReturnRequestForm.php:295
+#: src/Service/ReturnRequestForm.php:298
 msgid "Please choose the kind of request you want to make."
 msgstr "Wybierz rodzaj zgłoszenia."
 
-#: src/Service/ReturnRequestForm.php:297
+#: src/Service/ReturnRequestForm.php:300
 msgid "The time limit for this kind of request has passed for this order."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:301
+#. translators: %s: comma-separated product names
+#: src/Service/ReturnRequestForm.php:309
+#, php-format
+msgid ""
+"These items cannot be returned: %s. If a product is faulty, choose Complaint "
+"or Repair instead."
+msgstr "Tych produktów nie można zwrócić: %s. Jeśli produkt jest wadliwy, wybierz reklamację albo naprawę."
+
+#: src/Service/ReturnRequestForm.php:313
 msgid "Please select at least one item."
 msgstr "Wybierz co najmniej jedną pozycję."
 
-#: src/Service/ReturnRequestForm.php:305
+#: src/Service/ReturnRequestForm.php:317
 msgid "Please choose a reason."
 msgstr "Wybierz powód."
 
-#: src/Service/ReturnRequestForm.php:307
+#: src/Service/ReturnRequestForm.php:319
 msgid "That reason does not match the chosen request type."
 msgstr "Ten powód nie pasuje do wybranego rodzaju zgłoszenia."
 
-#: src/Service/ReturnRequestForm.php:313
+#: src/Service/ReturnRequestForm.php:325
 msgid "Please choose a preferred remedy."
 msgstr "Wybierz preferowane rozwiązanie."
 
 #. translators: %s: request type label, e.g. "Return", "Complaint" or "Repair".
-#: src/Service/ReturnRequestForm.php:322
+#: src/Service/ReturnRequestForm.php:334
 #, php-format
 msgid "A %s request has already been submitted for this order."
 msgstr "Dla tego zamówienia wysłano już zgłoszenie tego rodzaju (%s)."
 
-#: src/Service/ReturnRequestForm.php:394
+#: src/Service/ReturnRequestForm.php:406
 msgid "Too many attempts. Please wait 15 minutes and try again."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:404
+#: src/Service/ReturnRequestForm.php:416
 msgid ""
 "We could not find an eligible order with that order number and email address."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:427
+#: src/Service/ReturnRequestForm.php:439
 msgid "Ordered without an account? Request a return with your order number."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:464
+#: src/Service/ReturnRequestForm.php:476
 msgid "This link has expired. Please look up your order again."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:478
+#: src/Service/ReturnRequestForm.php:490
 msgid "Request a return for a guest order"
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:479
+#: src/Service/ReturnRequestForm.php:491
 msgid ""
 "Enter the order number and the billing email address used at checkout. If "
 "you have an account, log in below instead."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:483
+#: src/Service/ReturnRequestForm.php:495
 msgid "Order number"
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:488
+#: src/Service/ReturnRequestForm.php:500
 msgid "Billing email"
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:493
+#: src/Service/ReturnRequestForm.php:505
 msgid "Find my order"
 msgstr ""
 
 #. translators: %s: order number
-#: src/Service/ReturnRequestForm.php:584
+#: src/Service/ReturnRequestForm.php:616
 #, php-format
 msgid "Order #%s"
 msgstr "Zamówienie #%s"
 
-#: src/Service/ReturnRequestForm.php:605
+#: src/Service/ReturnRequestForm.php:637
 msgid "What would you like to do?"
 msgstr "Czego oczekujesz?"
 
-#: src/Service/ReturnRequestForm.php:625
+#: src/Service/ReturnRequestForm.php:657
 msgid "Which items would you like to return?"
 msgstr "Które produkty chcesz zwrócić?"
 
-#: src/Service/ReturnRequestForm.php:633 src/Service/ReturnRequestForm.php:647
+#: src/Service/ReturnRequestForm.php:665 src/Service/ReturnRequestForm.php:684
 msgid "Select"
 msgstr "Wybierz"
 
-#: src/Service/ReturnRequestForm.php:658
+#: src/Service/ReturnRequestForm.php:695
 msgid "Quantity to return"
 msgstr "Ilość do zwrotu"
 
-#: src/Service/ReturnRequestForm.php:676
+#: src/Service/ReturnRequestForm.php:713
 msgid "Select a reason…"
 msgstr "Wybierz powód…"
 
-#: src/Service/ReturnRequestForm.php:697
+#: src/Service/ReturnRequestForm.php:734
 msgid "Select a remedy…"
 msgstr "Wybierz rozwiązanie…"
 
-#: src/Service/ReturnRequestForm.php:702
+#: src/Service/ReturnRequestForm.php:739
 msgid ""
 "Applies to complaint and repair requests. Under EU rules you can ask for a "
 "repair of a faulty item."
@@ -590,78 +604,78 @@ msgstr ""
 "Dotyczy reklamacji i zgłoszeń naprawy. Zgodnie z przepisami UE możesz "
 "zażądać naprawy wadliwego produktu."
 
-#: src/Service/ReturnRequestForm.php:709
+#: src/Service/ReturnRequestForm.php:746
 msgid "Additional details"
 msgstr "Dodatkowe informacje"
 
-#: src/Service/ReturnRequestForm.php:725
+#: src/Service/ReturnRequestForm.php:762
 msgid "Submit return request"
 msgstr "Wyślij zgłoszenie zwrotu"
 
-#: src/Service/ReturnRequestForm.php:726
+#: src/Service/ReturnRequestForm.php:763
 msgid "Cancel"
 msgstr "Anuluj"
 
 #. translators: 1: request type label, 2: order number, 3: site name
-#: src/Service/ReturnRequestForm.php:754
+#: src/Service/ReturnRequestForm.php:791
 #, php-format
 msgid "A new %1$s request was submitted for order #%2$s on %3$s."
 msgstr "Nowe zgłoszenie (%1$s) do zamówienia #%2$s w sklepie %3$s."
 
-#: src/Service/ReturnRequestForm.php:760
+#: src/Service/ReturnRequestForm.php:797
 msgid "Customer:"
 msgstr "Klient:"
 
-#: src/Service/ReturnRequestForm.php:761 src/Service/ReturnRequestForm.php:820
+#: src/Service/ReturnRequestForm.php:798 src/Service/ReturnRequestForm.php:857
 msgid "Type:"
 msgstr "Rodzaj:"
 
-#: src/Service/ReturnRequestForm.php:762
+#: src/Service/ReturnRequestForm.php:799
 msgid "Reason:"
 msgstr "Powód:"
 
-#: src/Service/ReturnRequestForm.php:765
+#: src/Service/ReturnRequestForm.php:802
 msgid "Preferred remedy:"
 msgstr "Preferowane rozwiązanie:"
 
-#: src/Service/ReturnRequestForm.php:769 src/Service/ReturnRequestForm.php:822
+#: src/Service/ReturnRequestForm.php:806 src/Service/ReturnRequestForm.php:859
 msgid "Requested items:"
 msgstr "Zgłoszone produkty:"
 
-#: src/Service/ReturnRequestForm.php:777
+#: src/Service/ReturnRequestForm.php:814
 msgid "Customer note:"
 msgstr "Notatka klienta:"
 
-#: src/Service/ReturnRequestForm.php:784
+#: src/Service/ReturnRequestForm.php:821
 msgid "Manage in admin:"
 msgstr "Zarządzaj w panelu administracyjnym:"
 
 #. translators: 1: request type label, 2: order number
-#: src/Service/ReturnRequestForm.php:788
+#: src/Service/ReturnRequestForm.php:825
 #, php-format
 msgid "New %1$s request for order #%2$s"
 msgstr "Nowe zgłoszenie (%1$s) do zamówienia #%2$s"
 
 #. translators: 1: request type label, 2: order number
-#: src/Service/ReturnRequestForm.php:814
+#: src/Service/ReturnRequestForm.php:851
 #, php-format
 msgid "We have received your %1$s request for order #%2$s."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:819
+#: src/Service/ReturnRequestForm.php:856
 msgid "Request number:"
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:829
+#: src/Service/ReturnRequestForm.php:866
 msgid "We will review your request and get back to you."
 msgstr ""
 
-#: src/Service/ReturnRequestForm.php:832
+#: src/Service/ReturnRequestForm.php:869
 msgid "You can follow its status in your account:"
 msgstr ""
 
 #. translators: 1: site name, 2: request type label, 3: request number
-#: src/Service/ReturnRequestForm.php:840
+#: src/Service/ReturnRequestForm.php:877
 #, php-format
 msgid "[%1$s] Your %2$s request #%3$d has been received"
 msgstr ""
@@ -794,12 +808,6 @@ msgstr "Wymiana"
 #: src/Support/Types.php:108
 msgid "Refund"
 msgstr "Zwrot pieniędzy"
-
-#. translators: %s: link to the privacy notice
-#: src/Admin/Settings.php:400
-#, php-format
-msgid "What this plugin stores and sends is described at %s."
-msgstr ""
 
 #~ msgid ""
 #~ "Let customers request returns, complaints and repairs (Right to Repair) "

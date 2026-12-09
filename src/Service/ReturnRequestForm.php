@@ -40,8 +40,8 @@ final class ReturnRequestForm implements HasHooks
     /** @var array<string, string> Submitted values retained for the error re-render. */
     private array $submitted = [];
 
-    /** Whether the customer picked an item the shop excludes from returns. */
-    private bool $excludedSelected = false;
+    /** @var list<string> Names of the selected items the shop excludes from returns. */
+    private array $excludedNames = [];
 
     public function __construct(
         private readonly ReturnRequest $requests,
@@ -300,10 +300,17 @@ final class ReturnRequestForm implements HasHooks
             $this->errors['type'] = __('The time limit for this kind of request has passed for this order.', 'redono');
         }
 
-        if ([] === $items) {
-            $this->errors['items'] = $this->excludedSelected
-                ? __('The items you selected cannot be returned. If a product is faulty, choose Complaint or Repair instead.', 'redono')
-                : __('Please select at least one item.', 'redono');
+        if ([] !== $this->excludedNames) {
+            // A mixed selection would otherwise be submitted without the
+            // excluded lines and the customer would never learn they were left
+            // out, so the whole request stops here and the lines are named.
+            $this->errors['items'] = sprintf(
+                /* translators: %s: comma-separated product names */
+                __('These items cannot be returned: %s. If a product is faulty, choose Complaint or Repair instead.', 'redono'),
+                implode(', ', $this->excludedNames),
+            );
+        } elseif ([] === $items) {
+            $this->errors['items'] = __('Please select at least one item.', 'redono');
         }
 
         if ('' === $reason) {
@@ -570,7 +577,7 @@ final class ReturnRequestForm implements HasHooks
              * @param string                 $type    The chosen request type, e.g. "return", "complaint" or "repair".
              */
             if (! apply_filters('returns/item_returnable', true, $item, $order, $type)) {
-                $this->excludedSelected = true;
+                $this->excludedNames[] = $item->get_name();
                 continue;
             }
 
