@@ -57,6 +57,8 @@ In WordPress. Each request is a private `returns_rma` custom post type with its 
 * Translation ready (POT included) and clean uninstall.
 * HPOS and cart/checkout blocks compatible.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Redono Pro ==
 
 Redono Pro is a separate paid plugin that extends Redono.
